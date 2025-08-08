@@ -1,0 +1,83 @@
+h1{
+    text-align: center;
+    font-weight: 300;
+    font-size: 70px;
+    margin: 5rem;
+}
+
+h2{
+    text-align: center;
+    font-size: 35px;
+}
+
+input{
+    padding: 1rem;
+}
+
+button {
+    background-color: blue;
+    border-radius: 8px;
+    color: white;
+    padding: 1rem;
+    cursor: pointer;
+    border: none;
+    margin-top: 0.4rem;
+    margin-left: 2rem;
+}
+
+button:hover{
+    color: blue;
+    cursor: pointer;
+    background-color: white;
+    box-shadow: 1px 1px 1px 1px blue;
+}
+
+#form{
+    padding: 1rem;
+    text-align: center;
+}
+
+.loader {
+    display: block;
+    --loader-color: #0071e2;
+    width: 30%;
+    height: 5px;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.2);
+    position: relative;
+    margin: 20px auto;
+}
+
+.loader::before {
+    content: "";
+    position: absolute;
+    background: var(--loader-color);
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    border-radius: 30px;
+    animation: moving 1s ease-in-out infinite;
+    ;
+}
+
+@keyframes moving {
+    50% {
+        width: 100%;
+    }
+
+    100% {
+        width: 0;
+        right: 0;
+        left: unset;
+    }
+}
+
+#cont{
+    display: none;
+}
+
+#load-h{
+    font-weight: 200;
+    text-align: center;
+}

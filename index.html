@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get ur mind read</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Want me to read your mind?</h1>
+    <h2>I will read the number in your mind!</h2>
+    <div id="form">
+        <form onsubmit="read(event)">
+            <input type="number" required id="v">
+            <button type="submit">Read my mind</button>
+        </form>
+    </div>    
+    <div id="cont">
+        <h2 id="load-h"></h2>
+        <div class="loader"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
